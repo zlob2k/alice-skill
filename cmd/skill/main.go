@@ -31,7 +31,7 @@ func webhook(w http.ResponseWriter, r *http.Request) {
 	_, _ = w.Write([]byte(`
       {
         "response": {
-          "text": "Sorry i cant do anything. Извините, я пока ничего не умею"
+          "text": "Sorry i cant do anything. Извини, я пока ничего не умею"
         },
         "version": "1.0"
       }
